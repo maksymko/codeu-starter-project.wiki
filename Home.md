@@ -1,3 +1,3 @@
 Welcome to the CodeU 2019 Spring Team 32 Project wiki!
 
-The production page can be viewed on the web [here](https://sp19-codeu-32-5823.appspot.com/).
+The production page can be viewed on the web [here](https://sp19-codeu-32-5823.appspot.com/home.html).
